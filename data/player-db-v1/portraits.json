@@ -1345,6 +1345,11 @@
    "moved_from": "FD-033",
    "moved_at": "2026-11-17"
   },
+  "FD-265": {
+   "model": "gpt-image-2.5-flare",
+   "figma_node": "10:38",
+   "generated_at": "2026-12-01"
+  },
   "FD-266": {
    "model": "gpt-image-2.5-flare",
    "figma_node": "2:3",
@@ -1366,12 +1371,37 @@
    "moved_from": "FD-048",
    "moved_at": "2026-11-17"
   },
+  "FD-269": {
+   "model": "gpt-image-2.5-flare",
+   "figma_node": "10:39",
+   "generated_at": "2026-12-01"
+  },
+  "FD-270": {
+   "model": "gpt-image-2.5-flare",
+   "figma_node": "10:40",
+   "generated_at": "2026-12-01"
+  },
+  "FD-271": {
+   "model": "gpt-image-2.5-flare",
+   "figma_node": "10:41",
+   "generated_at": "2026-12-01"
+  },
+  "FD-272": {
+   "model": "gpt-image-2.5-flare",
+   "figma_node": "10:42",
+   "generated_at": "2026-12-01"
+  },
   "FD-273": {
    "model": "gpt-image-2.5-flare",
    "figma_node": "7:39",
    "generated_at": "2026-11-15",
    "moved_from": "FD-188",
    "moved_at": "2026-11-17"
+  },
+  "FD-274": {
+   "model": "gpt-image-2.5-flare",
+   "figma_node": "10:43",
+   "generated_at": "2026-12-01"
   },
   "FD-275": {
    "model": "gpt-image-2.5-flare",
@@ -1386,6 +1416,11 @@
    "generated_at": "2026-11-17",
    "moved_from": "FD-241",
    "moved_at": "2026-11-17"
+  },
+  "FD-277": {
+   "model": "gpt-image-2.5-flare",
+   "figma_node": "10:44",
+   "generated_at": "2026-12-01"
   },
   "FD-278": {
    "model": "gpt-image-2.5-flare",
@@ -1414,6 +1449,11 @@
    "generated_at": "2026-11-14",
    "moved_from": "FD-138",
    "moved_at": "2026-11-17"
+  },
+  "FD-282": {
+   "model": "gpt-image-2.5-flare",
+   "figma_node": "10:45",
+   "generated_at": "2026-12-01"
   },
   "FD-283": {
    "model": "gpt-image-2.5-flare",
@@ -1471,6 +1511,16 @@
    "moved_from": "FD-052",
    "moved_at": "2026-11-17"
   },
+  "FD-291": {
+   "model": "gpt-image-2.5-flare",
+   "figma_node": "10:46",
+   "generated_at": "2026-12-01"
+  },
+  "FD-292": {
+   "model": "gpt-image-2.5-flare",
+   "figma_node": "10:47",
+   "generated_at": "2026-12-01"
+  },
   "FD-293": {
    "model": "gpt-image-2.5-flare",
    "figma_node": "7:10",
@@ -1491,6 +1541,26 @@
    "generated_at": "2026-11-14",
    "moved_from": "FD-086",
    "moved_at": "2026-11-17"
+  },
+  "FD-296": {
+   "model": "gpt-image-2.5-flare",
+   "figma_node": "10:48",
+   "generated_at": "2026-12-01"
+  },
+  "FD-297": {
+   "model": "gpt-image-2.5-flare",
+   "figma_node": "10:49",
+   "generated_at": "2026-12-01"
+  },
+  "FD-298": {
+   "model": "gpt-image-2.5-flare",
+   "figma_node": "10:50",
+   "generated_at": "2026-12-01"
+  },
+  "FD-299": {
+   "model": "gpt-image-2.5-flare",
+   "figma_node": "11:51",
+   "generated_at": "2026-12-01"
   },
   "FD-300": {
    "model": "gpt-image-2.5-flare",
